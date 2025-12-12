@@ -1,0 +1,150 @@
+.navbar {
+  width: 100%;
+  height: 60px;
+  background-color: #ffffff;
+  display: flex;
+  align-items: center;
+  padding: 0 20px;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+  border-bottom: 1px solid #e5e5e5;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+
+.navbar-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  max-width: 1200px;
+  width: 100%;
+  margin: 0 auto;
+  height: 60px;
+}
+
+
+.navbar-left {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  flex: 1;
+  margin-left: 10px;
+}
+
+.explore-btn {
+  background: none;
+  border: none;
+  color: #1865f2;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  padding: 8px 12px;
+  border-radius: 4px;
+  transition: background-color 0.2s;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.explore-btn:hover {
+  background: #f7f9fc;
+}
+
+/* Search Section */
+.search-container {
+  position: relative;
+  max-width: 300px;
+}
+
+.search-input {
+  border: 2px solid #d9d9d9;
+  border-radius: 8px;
+  padding: 10px 40px 10px 16px;
+  width: 280px;
+  font-size: 16px;
+  outline: none;
+  background-color: #ffffff;
+  transition: border-color 0.2s;
+}
+
+.search-input:focus {
+  border-color: #1865f2;
+}
+
+.search-icon {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #888;
+  pointer-events: none;
+  font-size: 18px;
+}
+
+/* Center Section - Logo */
+.navbar-center {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  margin: 0 40px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+}
+
+.logo-text {
+  font-size: 20px;
+  font-weight: 700;
+  color: #0d1821;
+}
+
+/* Right Section */
+.navbar-right {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex: 1;
+  justify-content: flex-end;
+}
+
+/* Button Styles */
+.donate-btn,
+.login-btn,
+.signup-btn {
+  border: none;
+  padding: 10px 16px;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+  white-space: nowrap;
+}
+
+.donate-btn,
+.login-btn {
+  background: none;
+  color: #1865f2;
+}
+
+.donate-btn:hover,
+.login-btn:hover {
+  background: #f7f9fc;
+}
+
+.signup-btn {
+  background-color: #1865f2;
+  color: #ffffff;
+  padding: 10px 20px;
+}
+
+.signup-btn:hover {
+  background-color: #1355d6;
+}
+
